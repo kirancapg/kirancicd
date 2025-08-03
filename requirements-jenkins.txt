@@ -1,0 +1,26 @@
+# Requirements for Jenkins CI/CD Pipeline
+# This file ensures all dependencies are available in Jenkins environment
+
+# Core testing framework
+pytest==8.3.3
+pytest-html==4.1.1
+pytest-xdist==3.5.0
+
+# Playwright browser automation
+playwright==1.48.0
+pytest-playwright==0.5.2
+
+# BDD framework
+pytest-bdd==7.3.0
+
+# Allure reporting
+allure-pytest==2.13.5
+allure-python-commons==2.13.5
+
+# Additional utilities
+requests==2.31.0
+pydantic==2.5.0
+
+# Development tools (optional)
+black==23.12.1
+flake8==7.0.0

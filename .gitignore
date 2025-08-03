@@ -1,0 +1,87 @@
+# .gitignore for Playwright Python Project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Playwright
+playwright-report/
+test-results/
+trace.zip
+
+# Allure
+allure-results/
+allure-report/
+allure-report-simple/
+
+# Screenshots and Debug Files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.html
+page_source.html
+test_failure_debug.png
+debug_page.png
+product_not_found.png
+test_error.png
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules (if using npm for Allure)
+node_modules/
+package-lock.json
+package.json
+
+# Jenkins
+.jenkins/
+
+# Temporary files
+*.tmp
+*.temp

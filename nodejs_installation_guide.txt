@@ -1,0 +1,38 @@
+🚀 How to Install Node.js and Fix npm Issue
+==================================================
+
+STEP 1: Download Node.js
+------------------------
+1. Go to https://nodejs.org/
+2. Download the LTS (Long Term Support) version
+3. Choose "Windows Installer (.msi)" for your system (64-bit or 32-bit)
+
+STEP 2: Install Node.js
+-----------------------
+1. Run the downloaded .msi file
+2. Follow the installation wizard
+3. Make sure to check "Add to PATH" during installation
+4. Restart your command prompt/PowerShell after installation
+
+STEP 3: Verify Installation
+---------------------------
+Open a new PowerShell window and run:
+  node --version
+  npm --version
+
+If both commands show version numbers, you're ready!
+
+STEP 4: Install Allure CLI
+--------------------------
+  npm install -g allure-commandline
+
+STEP 5: Serve Allure Report
+---------------------------
+  cd "c:\Users\kiran\OneDrive\Desktop\vscodeFolder\CICD"
+  allure serve allure-results
+
+This will open the report on localhost (usually http://localhost:port)
+
+==================================================
+Alternative: Use our Python-based solution below!
+==================================================
